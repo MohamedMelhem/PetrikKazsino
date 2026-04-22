@@ -1,0 +1,262 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:av="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="av" x:Class="PetrikKazsino.MainWindow"
+        Title="🎰 Petrik Casino" Height="560" Width="1000"
+        Background="#1A1A1A">
+
+	<Grid Margin="0,0,-64,-31">
+		<Grid.ColumnDefinitions>
+			<ColumnDefinition Width="77*"/>
+			<ColumnDefinition Width="27*"/>
+			<ColumnDefinition Width="328*"/>
+		</Grid.ColumnDefinitions>
+
+
+		<Label Content=" PETRIK CASINO 🎰"
+               Foreground="White"
+               FontSize="26"
+               FontWeight="Bold"
+               HorizontalAlignment="Left"
+               Margin="75,20,0,0"
+               VerticalAlignment="Top" Grid.Column="2"/>
+
+
+		<Label x:Name="kreditszam"
+			   Content="Credit : 100"
+               Foreground="White"
+               FontSize="16"
+               Margin="20,20,0,0"
+               VerticalAlignment="Top" Grid.ColumnSpan="3"/>
+
+
+		<Border Background="#2E2E2E"
+                CornerRadius="15"
+                Width="351"
+                Height="101"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top"
+                Margin="32,79,0,0"
+                BorderBrush="Gold"
+                BorderThickness="3" Grid.Column="2">
+
+			<Grid>
+				<Grid.RowDefinitions>
+					<RowDefinition Height="6*"/>
+					<RowDefinition Height="13*"/>
+					<RowDefinition Height="0*"/>
+				</Grid.RowDefinitions>
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition/>
+					<ColumnDefinition/>
+					<ColumnDefinition/>
+				</Grid.ColumnDefinitions>
+
+
+				<Rectangle Grid.Column="1"
+                           Width="2"
+                           Fill="White"
+                           HorizontalAlignment="Left" Grid.RowSpan="2"/>
+
+				<Rectangle Grid.Column="2"
+                           Width="2"
+                           Fill="White"
+                           HorizontalAlignment="Left" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot12"
+                       Content="😀"
+                       Foreground="White"
+                       FontSize="32"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot22"
+                       Content="😀"
+                       Foreground="White"
+                       FontSize="32"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       Grid.Column="1" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot32"
+                       Content="😀"
+                       Foreground="White"
+                       FontSize="32"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       Grid.Column="2" Grid.RowSpan="2"/>
+			</Grid>
+		</Border>
+
+
+		<Button Content="🎲 SPIN 🎲"
+                Width="220"
+                Height="70"
+                FontSize="18"
+                FontWeight="Bold"
+                Foreground="Black"
+                Background="Gold"
+                BorderBrush="Orange"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top"
+                Margin="91,414,0,0"
+                Click="Button_Click" RenderTransformOrigin="1,0" Grid.Column="2">
+			<Button.Effect>
+				<DropShadowEffect/>
+			</Button.Effect>
+			<Button.RenderTransform>
+				<TransformGroup>
+					<ScaleTransform/>
+					<SkewTransform/>
+					<RotateTransform Angle="0.347"/>
+					<TranslateTransform X="-0.792309" Y="-6"/>
+				</TransformGroup>
+			</Button.RenderTransform>
+			<Button.Style>
+				<Style/>
+			</Button.Style>
+		</Button>
+
+
+		<Label x:Name="eredmenyLabel"
+               Content=""
+               Foreground="White"
+               FontSize="18"
+               HorizontalAlignment="Left"
+               Margin="219,250,0,0"
+               VerticalAlignment="Top" Grid.Column="2"/>
+		<Label x:Name="WorL" Content="" HorizontalAlignment="Left" Margin="471,104,0,0" VerticalAlignment="Top" Height="55" Width="230" Background="{x:Null}" Grid.Column="2"/>
+		<Button Content="Credits" RenderTransformOrigin="6.492,0.421" Margin="488,421,95,103" Background="#FFE6FF04" Click="Button_Click_1" Grid.Column="2"/>
+
+		<ListBox x:Name="eredmenyBox"
+         Grid.ColumnSpan="2"
+         Margin="9,114,51,153"
+         Background="#FF2B2A2A">
+
+			<ListBox.ItemContainerStyle>
+				<Style TargetType="ListBoxItem">
+					<Setter Property="Foreground" Value="White"/>
+				</Style>
+			</ListBox.ItemContainerStyle>
+
+		</ListBox>
+		<Border Background="#2E2E2E"
+	  CornerRadius="15"
+	  Width="351"
+	  Height="101"
+	  HorizontalAlignment="Left"
+	  VerticalAlignment="Top"
+	  Margin="33,178,0,0"
+	  BorderBrush="Gold"
+	  BorderThickness="3" Grid.Column="2">
+
+			<Grid>
+				<Grid.RowDefinitions>
+					<RowDefinition Height="6*"/>
+					<RowDefinition Height="13*"/>
+					<RowDefinition Height="0*"/>
+				</Grid.RowDefinitions>
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition/>
+					<ColumnDefinition/>
+					<ColumnDefinition/>
+				</Grid.ColumnDefinitions>
+
+
+				<Rectangle Grid.Column="1"
+			  Width="2"
+			  Fill="White"
+			  HorizontalAlignment="Left" Grid.RowSpan="2"/>
+
+				<Rectangle Grid.Column="2"
+			  Width="2"
+			  Fill="White"
+			  HorizontalAlignment="Left" Grid.RowSpan="2"/>
+
+
+				<Label x:Name="slot4"
+			  Content="😀"
+			  Foreground="White"
+			  FontSize="32"
+			  HorizontalAlignment="Center"
+			  VerticalAlignment="Center" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot5"
+			  Content="😀"
+			  Foreground="White"
+			  FontSize="32"
+			  HorizontalAlignment="Center"
+			  VerticalAlignment="Center"
+			  Grid.Column="1" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot6"
+			  Content="😀"
+			  Foreground="White"
+			  FontSize="32"
+			  HorizontalAlignment="Center"
+			  VerticalAlignment="Center"
+			  Grid.Column="2" Grid.RowSpan="2"/>
+			</Grid>
+		</Border>
+		<Border Background="#2E2E2E"
+	  CornerRadius="15"
+	  Width="351"
+	  Height="101"
+	  HorizontalAlignment="Left"
+	  VerticalAlignment="Top"
+	  Margin="30,281,0,0"
+	  BorderBrush="Gold"
+	  BorderThickness="3" Grid.Column="2">
+
+			<Grid>
+				<Grid.RowDefinitions>
+					<RowDefinition Height="6*"/>
+					<RowDefinition Height="13*"/>
+					<RowDefinition Height="0*"/>
+				</Grid.RowDefinitions>
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition/>
+					<ColumnDefinition/>
+					<ColumnDefinition/>
+				</Grid.ColumnDefinitions>
+
+
+				<Rectangle Grid.Column="1"
+			  Width="2"
+			  Fill="White"
+			  HorizontalAlignment="Left" Grid.RowSpan="2"/>
+
+				<Rectangle Grid.Column="2"
+			  Width="2"
+			  Fill="White"
+			  HorizontalAlignment="Left" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot7"
+			  Content="😀"
+			  Foreground="White"
+			  FontSize="32"
+			  HorizontalAlignment="Center"
+			  VerticalAlignment="Center" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot8"
+			  Content="😀"
+			  Foreground="White"
+			  FontSize="32"
+			  HorizontalAlignment="Center"
+			  VerticalAlignment="Center"
+			  Grid.Column="1" Grid.RowSpan="2"/>
+
+				<Label x:Name="slot9"
+			  Content="😀"
+			  Foreground="White"
+			  FontSize="32"
+			  HorizontalAlignment="Center"
+			  VerticalAlignment="Center"
+			  Grid.Column="2" Grid.RowSpan="2"/>
+			</Grid>
+		</Border>
+		<Rectangle Grid.Column="2" HorizontalAlignment="Left" Height="235" Margin="404,141,0,0" Stroke="Black" VerticalAlignment="Top" Width="15" Fill="#FFC8B953"/>
+		<Ellipse Grid.Column="2" HorizontalAlignment="Left" Height="19" Margin="402,129,0,0" Stroke="Black" VerticalAlignment="Top" Width="19" Fill="Red"/>
+
+	</Grid>
+</Window>
